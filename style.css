@@ -1,0 +1,138 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    margin:0;
+    background-color: #f4ecd9;
+    color: #30352b;
+    font-family: Arial, sans-serif;
+}
+header {
+    text-align:center;
+    padding: 45px 20px;
+    background-color: #b6c3a3;
+    border-bottom: 2px solid #30352b;
+}
+.small-text {
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+h1{
+    font-family: Georgia, serif;
+    font-size: 70px;
+    color: #ae392b;
+    margin: 10px 0;
+    letter-spacing: -3px;
+}
+h2 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+main{
+    max-width: 800px;
+    margin: 35px auto;
+    padding: 0 20px;
+
+}
+.ingredients{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: 25px 0;
+}
+.ingredients label{
+    position: relative;
+    cursor: pointer;
+}
+.ingredients input{
+    position: absolute;
+    opacity: 0;
+}
+.ingredients span{
+display: block;
+text-align: center;
+background-color: #fffaf0;
+border: 1px solid #30352b;
+border-radius: 10px;
+padding: 20px 5px;
+font-size: 17px;
+line-height: 1.7;
+}
+.ingredients span:hover{
+    background-color: #e6e9d7;
+}
+.ingredients input:checked + span{
+    background-color: #b6c3a3;
+    box-shadow: inset 0 0 0 1px #30352b;
+}
+.ingredients input:focus-visible + span{
+    outline: 3px solid #ae392b;
+    outline-offset: 2px;
+}
+.buttons {
+    display: flex;
+    gap: 10px;
+}
+button{
+    padding: 14px 20px;
+    border: 1px solid #ae392b;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+#cook {
+    background-color: #ae392b;
+    color: white;
+    flex: 1;
+}
+#clear {
+    background-color: transparent;
+    color: #ae392b;
+}
+button:hover{
+    opacity: 0.85;
+}
+.menu{
+    margin-top: 40px;
+    border-top: 1px solid #30352b;
+}
+.note{
+    font-size: 13px;
+    color: #555b4f;
+}
+.recipe {
+    background-color: #fffaf0;
+    border: 1px solid #30352b;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 14px 0;
+}
+.recipe h3{
+    font-family: Georgia, serif;
+    font-size: 24px;
+    margin: 0 0 8px;
+    color: #ae392b;
+}
+.recipe p{
+    line-height: 1.5;
+}
+summary{
+    cursor: pointer;
+    color: #46593b;
+    font-weight: bold;
+}
+footer{
+    text-align: center;
+    padding: 25px;
+    font-family: Georgia, serif;
+    font-style: italic;
+}
+@media (max-width : 550px) {
+    h1 {
+        font-size: 48px;
+    }
+    .ingredients{
+        grid-template-columns: repeat (3, 1fr);
+    }
+}
